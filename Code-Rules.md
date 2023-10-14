@@ -19,19 +19,19 @@ Fachklassendiagramm
 ## Programmierregel 11 Vermeide so weit wie möglich Fallunterscheidungen. 
 Verwende stattdessen Spezialisierung von Funktionen.
 
-## Programmierregel 12
-Fehlersituationen
-(Ausnahmen)
-müssen
-mit
-aussagekräftigen
-Nachrichten versehen werden, so dass die Fehlerursache auf Eingaben in die Funktion selbst
-zurückzuführen ist
+## Programmierregel 12 Fehlersituationen (Ausnahmen) müssen mit aussagekräftigen Nachrichten versehen werden, so dass die Fehlerursache auf Eingaben in die Funktion selbst zurückzuführen ist
 
 ## Programmierregel 4 Ein Programmblock (z.B. eine Funktion) wird in einheitlicher Weise
 kommentiert.
 
 ## Programmierregel 5 Die Notwendigkeit des Dokumentierens einer kleinen Menge von Programmanweisungen deutet darauf hin, den zu kommentierenden Block als separate Funktion bereitzustellen!
+
+## Programmierregeln 5.1 Kommentare können lügen, Code nicht
+Es sollte nicht nötig sein Kommentare innerhalb einer Funktion zu schreiben. Besser ist es klare Variablennamen zu vergeben
+Bevor man Code mit menschlischer Sprache erklärt sollte man lieber den Code menschlischer schreiben.
+Sinnvolle Code Kommentare:
+ Code der aufgrund von Performance eine bestimmte Struktur hat
+ Code der auf ein Mathematisches Prinzip oder Algorithmus verweißt
 
 
 ## Programmierregel 6 Anweisungsfolgen werden niemals kopiert. Stattdessen wird der zu duplizierende Block als Funktion deklariert und diese an mehreren Stellen aufgerufen.
@@ -48,3 +48,25 @@ jeweils groß) bezeichnet.
 ## Programmierregel 10 Spezialisierungen in mehreren Argumenten sollten so ausgeführt werden, dass es für alle Typkombinationen in den Aktualparametern stets eine kleinste Implementierung gibt
 Eine kleinste Implementierung liegt genau dann vor, wenn es für jedes e in der Menge Implse genau ein
 minimales Element gibt (dieses ist dann das kleinste)
+
+## Programmierregel 11 Funktionen sollten nicht tiefer sein, als 3 Ebenen
+execute()
+{
+  // 1 Deep
+  if(something == true)
+  {
+     //2 Deep
+     foreach(item : List)
+     {
+        //3 Deep maximum
+        if(somethingElse == false)
+        {
+           //too Deep. Time to Refachtor!!
+        }
+     }
+  }
+}
+Lösung: 
+* Extraktion (Code in neue Methode auslagern)
+* Invertion Reihenfolge von Conditionen ändern, für frühen Return
+
