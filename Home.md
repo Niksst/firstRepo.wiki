@@ -20,14 +20,17 @@ Ablauf der Softwareentwicklung
 * Test-Phase
 * Dokumentation
 
-Die Analyse-Phase beantwortet die Frage, was das System leisten soll (und nicht wie es das
+Die Analyse-Phase beantwortet die Frage, **was** das System leisten soll (und nicht wie es das
 tun soll)
 
 Die Entwurfs-Phase beschreiben die Struktur einer technischen Lösung für eine
-Entwicklungsaufgabe mit der gegebenen Technik. Es wird geklärt, WIE das System gestaltet
+Entwicklungsaufgabe mit der gegebenen Technik. Es wird geklärt, **WIE** das System gestaltet
 werden muss, um die Aufgabe zu lösen.
 
 * wie sind die Eingaben und Ausgaben für das Programm?
 * was sind Grenzfälle?
 * wurde die grundlegende Problemstellung verstanden?
 * Bei welchem Geschäftsprozess soll das Programm helfen?
+
+Implementierungsphase
+Codierung
