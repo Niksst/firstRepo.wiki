@@ -15,3 +15,8 @@ Ausgabe (Test-Driven Development)
 ## Programmierregel 3 Erstelle ein Glossar mit allen wichtigen Begriffen des Problembereichs, aus
 dem auch hervorgeht, welche Beziehungen die Begriffe untereinander haben.
 Fachklassendiagramm
+
+## Programmierregel 4 Ein Programmblock (z.B. eine Funktion) wird in einheitlicher Weise
+kommentiert.
+
+## Programmierregel 5 Die Notwendigkeit des Dokumentierens einer kleinen Menge von Programmanweisungen deutet darauf hin, den zu kommentierenden Block als separate Funktion bereitzustellen!
