@@ -13,6 +13,13 @@ Was heißt dabei „erfolgreich“? Ein Software-Produkt kann nur dann erfolgrei
 (3) ... es gut dokumentiert ist und
 (4) ... es in verschiedenen Kontexten eingesetzt werden kann.
 
+Ablauf der Softwareentwicklung
+* Analyse-Phase
+* Entwurfs-Phase
+* Implementierungsphase
+* Test-Phase
+* Dokumentation
+
 Die Analyse-Phase beantwortet die Frage, was das System leisten soll (und nicht wie es das
 tun soll)
 
