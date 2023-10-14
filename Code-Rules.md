@@ -75,4 +75,4 @@ Lösung:
 * Variablenname sollte niemals Abkürzungen sein
 * Keine Datentypen im Variablnamen (Hungarien Notation)
 * Units können in Namen stehen wenn es keine Bessere Lösung gibt mit einem allgemeinen Datentyp wie C# TimeSpan.TotalSeconds
-
+* Klassen sollten nicht "Base" oder "Abstract" im Namen haben. Eine Klasse sollte nicht Helper heißen  
