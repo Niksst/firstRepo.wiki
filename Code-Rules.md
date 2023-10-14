@@ -20,3 +20,19 @@ Fachklassendiagramm
 kommentiert.
 
 ## Programmierregel 5 Die Notwendigkeit des Dokumentierens einer kleinen Menge von Programmanweisungen deutet darauf hin, den zu kommentierenden Block als separate Funktion bereitzustellen!
+
+
+## Programmierregel 6 Anweisungsfolgen werden niemals kopiert. Stattdessen wird der zu duplizierende Block als Funktion deklariert und diese an mehreren Stellen aufgerufen.
+
+## Programmierregel 7 Schnittstellen von Funktionen werden mit aussagekräftigen Kommentaren versehen, die erklären, was die Funktion leistet. 
+Nur in begründeten Ausnahmefällen kann im Kommentar auf die Implementierung eingegangen werden. Funktionsname und Parameter sind
+entsprechend ihres Einflusses auf das Ergebnis aussagekräftig zu benennen.
+
+## Programmierregel 9 Konstruktorfunktion und Datentyp werden (evtl. bis auf die Unterscheidung im Anfangsbuchstaben) identisch benannt
+Diese Konvention wird uns auf die gängige Praxis hinleiten, dass Konstruktoren entsprechend des
+Datentyps benannt werden, den sie konstruieren. In Java werden beide sogar exakt identisch (Anfangsbuchstaben
+jeweils groß) bezeichnet.
+
+## Programmierregel 10 Spezialisierungen in mehreren Argumenten sollten so ausgeführt werden, dass es für alle Typkombinationen in den Aktualparametern stets eine kleinste Implementierung gibt
+Eine kleinste Implementierung liegt genau dann vor, wenn es für jedes e in der Menge Implse genau ein
+minimales Element gibt (dieses ist dann das kleinste)
