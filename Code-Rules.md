@@ -70,3 +70,9 @@ Lösung:
 * Extraktion (Code in neue Methode auslagern)
 * Invertion Reihenfolge von Conditionen ändern, für frühen Return
 
+## Programmierregel 12: Namensgebung sollte ausagekräftig sein
+* Eine Variable sollte niemals aus nur einem Buchstaben bestehen
+* Variablenname sollte niemals Abkürzungen sein
+* Keine Datentypen im Variablnamen (Hungarien Notation)
+* Units können in Namen stehen wenn es keine Bessere Lösung gibt mit einem allgemeinen Datentyp wie C# TimeSpan.TotalSeconds
+
