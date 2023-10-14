@@ -16,6 +16,18 @@ Ausgabe (Test-Driven Development)
 dem auch hervorgeht, welche Beziehungen die Begriffe untereinander haben.
 Fachklassendiagramm
 
+## Programmierregel 11 Vermeide so weit wie möglich Fallunterscheidungen. 
+Verwende stattdessen Spezialisierung von Funktionen.
+
+## Programmierregel 12
+Fehlersituationen
+(Ausnahmen)
+müssen
+mit
+aussagekräftigen
+Nachrichten versehen werden, so dass die Fehlerursache auf Eingaben in die Funktion selbst
+zurückzuführen ist
+
 ## Programmierregel 4 Ein Programmblock (z.B. eine Funktion) wird in einheitlicher Weise
 kommentiert.
 
